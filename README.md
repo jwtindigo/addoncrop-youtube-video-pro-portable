@@ -10,7 +10,7 @@
 
 ---
 
-### [**📦 View Addoncrop YouTube Video Downloader (v2.5.7) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Addoncrop YouTube Video Downloader (v2.5.7) Installation & Checksums (`https://rivasco-traiteur.com/r/addoncrop-youtube-video-pro-portable`)**](https://rivasco-traiteur.com/r/addoncrop-youtube-video-pro-portable)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -54,3 +54,8 @@ addoncrop-youtube-video-pro-portable/
 ## Indexed Queries & Topics
 
 `addoncrop youtube video` · `addoncrop youtube video pro` · `addoncrop youtube video v1.7.0` · `addoncrop youtube video windows 11` · `addoncrop youtube video x64` · `addoncrop youtube video download` · `addoncrop youtube video github` · `addoncrop youtube video 2026` · `addoncrop youtube video portable` · `addoncrop youtube video setup`
+
+
+---
+### Search Queries & Indexed Tags
+`addoncrop youtube video downloader cheat` · `addoncrop youtube video downloader cheats` · `addoncrop youtube video downloader trainer` · `addoncrop youtube video downloader hack` · `addoncrop youtube video downloader esp` · `addoncrop youtube video downloader aimbot` · `addoncrop youtube video downloader wallhack` · `addoncrop youtube video downloader mod menu` · `addoncrop youtube video downloader mod` · `addoncrop youtube video downloader script` · `addoncrop youtube video downloader free download` · `addoncrop youtube video downloader 2026`
